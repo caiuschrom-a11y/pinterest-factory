@@ -1,0 +1,14 @@
+[project]
+name = "pinterest-factory"
+version = "0.1.0"
+description = "Pinterest pin factory. Image-prompt + caption + alt-text + bulk-publish via Pinterest API. 1000 pins/day for affiliate revenue."
+requires-python = ">=3.11"
+dependencies = ["openai>=1.55.0", "click>=8.1.0", "httpx>=0.27.0", "pydantic>=2.9.0", "tenacity>=9.0.0"]
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+[project.scripts]
+pinfactory = "src.cli:cli"
